@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pdf
+*.docx
+*.pptx
+*.msg
+.claude/
+chefia.zip
+build_slide30.py
