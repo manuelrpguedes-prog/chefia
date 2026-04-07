@@ -503,6 +503,54 @@
       transform: translateY(-1px);
     }
 
+    /* ─── HERO ─── */
+    .hero {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 22px 24px;
+      text-align: center;
+    }
+    .hero-emoji { font-size: 3rem; display: block; margin-bottom: 14px; }
+    .hero h2 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--gray-900);
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+    .hero h2 span { color: var(--green); }
+    .hero p {
+      font-size: 0.9rem;
+      color: var(--gray-600);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .hero-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+    }
+    .hero-step {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--gray-50);
+      border-radius: 12px;
+      padding: 11px 14px;
+    }
+    .hero-step-icon {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      width: 36px; height: 36px;
+      background: var(--green-light);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hero-step-text { font-size: 0.87rem; color: var(--gray-700); line-height: 1.4; }
+    .hero-step-text strong { color: var(--gray-900); }
+
     /* ─── DIVIDER ─── */
     .recipes-wrap { padding: 16px; }
 
@@ -519,11 +567,32 @@
   <div class="header-inner">
     <span class="logo">🍳</span>
     <h1>ChefIA</h1>
-    <p>Receitas inteligentes com o que tens em casa</p>
+    <p>O teu chef pessoal com inteligência artificial</p>
   </div>
 </header>
 
 <main>
+
+  <!-- HERO -->
+  <div class="hero">
+    <span class="hero-emoji">🤔</span>
+    <h2>Não sabes o que <span>cozinhar</span> hoje?</h2>
+    <p>Tens alimentos no frigorífico que achas que não combinam? Não te preocupes — nós tratamos disso. Fotografa o que tens e a IA sugere-te receitas práticas em segundos.</p>
+    <div class="hero-steps">
+      <div class="hero-step">
+        <div class="hero-step-icon">📷</div>
+        <div class="hero-step-text"><strong>Fotografa os ingredientes</strong> que tens em casa — frigorífico, despensa, o que for</div>
+      </div>
+      <div class="hero-step">
+        <div class="hero-step-icon">👥</div>
+        <div class="hero-step-text"><strong>Diz para quantas pessoas</strong> estás a cozinhar</div>
+      </div>
+      <div class="hero-step">
+        <div class="hero-step-icon">✨</div>
+        <div class="hero-step-text"><strong>Recebe 3 receitas personalizadas</strong> com passos, tempos e quantidades exatas</div>
+      </div>
+    </div>
+  </div>
 
   <!-- STEP 1: PHOTO -->
   <div class="step-label">
